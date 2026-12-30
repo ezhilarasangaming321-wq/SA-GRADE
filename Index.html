@@ -1185,7 +1185,8 @@
 
     /* ================= LUT .CUBE PARSER ================= */
     function parseCubeLUT(text) {
-      const lines = text.split(/?
+      const lines = text.split(/
+?
 /);
       let size = 0; const vals = [];
       for (const line of lines) {
